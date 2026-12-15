@@ -1,0 +1,8 @@
+body{margin:0;font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;color:#24304a;background:#FFF8EE;line-height:1.7}
+main{max-width:720px;margin:0 auto;padding:48px 24px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+header img{width:72px;height:72px;border-radius:50%}
+h1{margin:0;font-size:32px}h2{margin-top:36px;font-size:20px}
+a{color:#D9483B}
+footer{margin-top:48px;font-size:14px;color:#6b7280}
+.en{color:#4b5563}
